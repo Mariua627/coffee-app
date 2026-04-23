@@ -27,7 +27,25 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+
+  {/* ШАПКА */}
+  <nav className="bg-black text-white p-4 flex gap-6">
+    <a href="/">Главная</a>
+    <a href="/menu">Меню</a>
+    <a href="/about">О нас</a>
+    <a href="/contacts">Контакты</a>
+  </nav>
+
+  {/* СТРАНИЦЫ */}
+  {children}
+
+  {/* ПОДВАЛ */}
+  <footer className="bg-black text-white text-center p-4 mt-auto">
+    © Coffee House 2026
+  </footer>
+
+</body>
     </html>
   );
 }
